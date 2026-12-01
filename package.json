@@ -404,20 +404,20 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.10",
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "@types/vscode": "1.85.0",
     "@vscode/test-cli": "^0.0.15",
     "@vscode/test-electron": "^3.1.0",
-    "@vscode/vsce": "^4.0.0",
+    "@vscode/vsce": "^4.1.1",
     "esbuild": "^0.28.2",
-    "eslint": "^10.12.0",
+    "eslint": "^10.16.0",
     "gifenc": "^1.0.3",
-    "mocha": "^11.7.6",
+    "mocha": "^12.0.3",
     "pngjs": "^7.0.0",
-    "prettier": "^3.9.9",
-    "puppeteer-core": "^25.12.0",
-    "typescript": "~5.9.3",
-    "typescript-eslint": "^8.71.1"
+    "prettier": "^3.10.1",
+    "puppeteer-core": "^25.19.0",
+    "typescript": "~7.0.2",
+    "typescript-eslint": "^8.74.0"
   },
   "dependencies": {
     "jsonc-parser": "^3.3.1"
